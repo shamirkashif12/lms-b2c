@@ -1,0 +1,198 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-800;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-semibold tracking-tight;
+    }
+
+    ::-webkit-scrollbar {
+        @apply w-1.5 h-1.5;
+    }
+    ::-webkit-scrollbar-track {
+        @apply bg-slate-100;
+    }
+    ::-webkit-scrollbar-thumb {
+        @apply bg-slate-300 rounded-full;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        @apply bg-slate-400;
+    }
+}
+
+@layer components {
+
+    /* ── Buttons ─────────────────────────────────────── */
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-indigo-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/20 transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-500/30 active:translate-y-0;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-600 to-cyan-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-cyan-500/20 transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-cyan-500/30;
+    }
+
+    .btn-muted {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-sm transition-all hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl bg-rose-50 px-4 py-2.5 text-sm font-medium text-rose-700 border border-rose-200 transition-all hover:bg-rose-100 hover:text-rose-800;
+    }
+
+    .btn-success {
+        @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-emerald-500/20 transition-all hover:-translate-y-0.5 hover:shadow-lg;
+    }
+
+    .btn-icon {
+        @apply inline-flex items-center justify-center rounded-lg p-2 text-slate-500 transition hover:bg-slate-100 hover:text-slate-700;
+    }
+
+    /* ── Cards ───────────────────────────────────────── */
+    .glass-card {
+        @apply rounded-2xl border border-white/70 bg-white/90 shadow-lg shadow-slate-200/60 backdrop-blur-sm;
+    }
+
+    .surface-card {
+        @apply rounded-2xl border border-slate-200 bg-white p-6 shadow-sm;
+    }
+
+    .stat-card {
+        @apply rounded-2xl border border-slate-200 bg-white p-5 shadow-sm hover:shadow-md transition-shadow;
+    }
+
+    /* ── Forms ───────────────────────────────────────── */
+    .field {
+        @apply w-full rounded-xl border-slate-300 bg-white px-4 py-2.5 text-sm shadow-sm transition focus:border-indigo-400 focus:ring-2 focus:ring-indigo-400/20 focus:outline-none;
+    }
+
+    .field-label {
+        @apply block text-sm font-medium text-slate-700 mb-1.5;
+    }
+
+    .field-hint {
+        @apply mt-1 text-xs text-slate-500;
+    }
+
+    .field-error {
+        @apply mt-1 text-xs text-rose-600;
+    }
+
+    /* ── Badges ──────────────────────────────────────── */
+    .badge {
+        @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium;
+    }
+
+    .badge-indigo {
+        @apply badge bg-indigo-100 text-indigo-700;
+    }
+
+    .badge-cyan {
+        @apply badge bg-cyan-100 text-cyan-700;
+    }
+
+    .badge-emerald {
+        @apply badge bg-emerald-100 text-emerald-700;
+    }
+
+    .badge-rose {
+        @apply badge bg-rose-100 text-rose-700;
+    }
+
+    .badge-amber {
+        @apply badge bg-amber-100 text-amber-700;
+    }
+
+    .badge-slate {
+        @apply badge bg-slate-100 text-slate-700;
+    }
+
+    /* ── Tables ──────────────────────────────────────── */
+    .data-table {
+        @apply w-full text-sm;
+    }
+
+    .data-table thead {
+        @apply border-b border-slate-100 bg-slate-50/80;
+    }
+
+    .data-table th {
+        @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-slate-500;
+    }
+
+    .data-table td {
+        @apply px-4 py-3.5 text-slate-700;
+    }
+
+    .data-table tbody tr {
+        @apply border-b border-slate-100 transition-colors hover:bg-slate-50/50;
+    }
+
+    .data-table tbody tr:last-child {
+        @apply border-0;
+    }
+
+    /* ── Sidebar portal layout ───────────────────────── */
+    .sidebar-link {
+        @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-slate-400 transition-all hover:bg-white/10 hover:text-white;
+    }
+
+    .sidebar-link.active {
+        @apply bg-white/15 text-white shadow-sm;
+    }
+
+    /* ── Progress bars ───────────────────────────────── */
+    .progress-bar {
+        @apply h-2 overflow-hidden rounded-full bg-slate-100;
+    }
+
+    .progress-fill {
+        @apply h-full rounded-full bg-gradient-to-r from-indigo-500 to-cyan-500 transition-all duration-500;
+    }
+
+    /* ── Avatar ──────────────────────────────────────── */
+    .avatar {
+        @apply inline-flex items-center justify-center rounded-full bg-gradient-to-br from-indigo-500 to-cyan-500 font-semibold text-white uppercase;
+    }
+
+    /* ── Misc utilities ──────────────────────────────── */
+    .card-hover {
+        @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/80;
+    }
+
+    .section-title {
+        @apply text-2xl font-bold text-slate-900;
+    }
+
+    .page-header {
+        @apply mb-6 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between;
+    }
+
+    .divider {
+        @apply my-6 border-t border-slate-100;
+    }
+
+    /* ── Quiz option selectors ───────────────────────── */
+    .quiz-option {
+        @apply flex cursor-pointer items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 transition-all has-[:checked]:border-indigo-400 has-[:checked]:bg-indigo-50 has-[:checked]:shadow-sm hover:border-slate-300 hover:bg-slate-50;
+    }
+}
+
+@layer utilities {
+    .text-gradient {
+        @apply bg-gradient-to-r from-indigo-600 to-cyan-500 bg-clip-text text-transparent;
+    }
+
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+}
